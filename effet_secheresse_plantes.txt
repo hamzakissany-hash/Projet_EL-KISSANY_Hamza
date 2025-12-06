@@ -1,0 +1,30 @@
+Effet de la sécheresse sur les plantes
+
+1. Introduction
+La sécheresse est l’un des stress abiotiques les plus importants affectant la croissance, le développement et la productivité des plantes. Elle entraîne un déficit hydrique qui perturbe plusieurs processus physiologiques essentiels.
+
+2. Effets morphologiques
+- Réduction de la surface foliaire
+- Flétrissement et perte de turgescence
+- Ralentissement de la croissance des tiges et racines
+- Senescence précoce des feuilles
+
+3. Effets physiologiques
+- Diminution de la photosynthèse due à la fermeture des stomates
+- Réduction des pigments photosynthétiques (chlorophylles, caroténoïdes)
+- Perturbation du transport des nutriments
+- Augmentation de la transpiration lorsque les stomates ne se ferment pas totalement
+
+4. Réponses biochimiques
+- Accumulation d’osmolytes (proline, sucres solubles)
+- Production accrue d’antioxydants pour limiter les dommages oxydatifs
+- Synthèse de protéines de stress (HSP, LEA)
+
+5. Adaptations et stratégies de tolérance
+- Développement de systèmes racinaires plus profonds
+- Régulation stomatique améliorée
+- Renforcement des parois cellulaires
+- Modifications métaboliques pour économiser l’eau
+
+6. Conclusion
+La sécheresse affecte profondément la morphologie, la physiologie et la biochimie des plantes. Comprendre ces mécanismes permet de mieux sélectionner ou améliorer des espèces résistantes afin d’assurer une meilleure productivité agricole dans les conditions climatiques actuelles.
